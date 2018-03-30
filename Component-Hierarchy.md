@@ -13,12 +13,12 @@
     * `SessionButtonsContainer` + `SessionButtons`
       * State: session
 
-Note: Inside App
+Note: `TrackPlayerContainer` is inside `App`
 ## TrackPlayer
 * `TrackPlayerContainer` + `TrackPlayer`
   * State: currentTrack, tracks[:id]
  
-Note: All other components are rendered inside Main
+Note: All other components are rendered inside `Main`
 ## Tracks
 * `TrackIndexContainer` + `TrackIndex`
   * Route: `/#/tracks` and `/#/users/:userId`
