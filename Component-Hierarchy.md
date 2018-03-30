@@ -16,18 +16,18 @@
 Note: Inside App
 ## TrackPlayer
 * `TrackPlayerContainer` + `TrackPlayer`
-  * State: currentTrack
+  * State: currentTrack, tracks[:id]
  
 Note: All other components are rendered inside Main
 ## Tracks
 * `TrackIndexContainer` + `TrackIndex`
-  * Route: `/#/` and `/#/users/:userId`
+  * Route: `/#/tracks` and `/#/users/:userId`
   * State: tracks, users
   * Components:
     * `TrackIndexItem`
 
 * `TrackSearchIndexContainer` + `TrackSearchIndex`
-  * Route: `/#/search`
+  * Route: `/#/search` and `/#/search/tracks
   * State: tracks, users, filteredTrackIds
   * Components:
     * `TrackSearchIndexItem`
@@ -36,6 +36,8 @@ Note: All other components are rendered inside Main
   * Route: `/#/tracks/:trackId`
   * State: tracks[:id], users[:id]
   * Components:
+    * `CommentFormContainer` + `CommentForm`
+      * State: errors.commentForm
     * `CommentIndexContainer` + `CommentIndex`
       * State: comments
       * Components:
@@ -52,7 +54,7 @@ Note: All other components are rendered inside Main
 
 # Users
 * `UserSearchIndexContainer` + `UserSearchIndex`
-  * Route `/#/search`
+  * Route `/#/search` and `/#/search/users
   * State: users, filteredUserIds
   * Components:
     * `UserSearchIndexItem`
