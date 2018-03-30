@@ -14,36 +14,36 @@
       * State: session
 
 Note: Inside App
-## SongPlayer
-* SongPlayerContainer + SongPlayer
-  * State: currentSong
+## TrackPlayer
+* TrackPlayerContainer + TrackPlayer
+  * State: currentTrack
  
 Note: All other components are rendered inside Main
-## Songs
-* SongIndexContainer + SongIndex
-  * Route: /#/ and /#/users/:userId/songs
-  * State: songs, users
+## Tracks
+* TrackIndexContainer + TrackIndex
+  * Route: /#/ and /#/users/:userId/tracks
+  * State: tracks, users
   * Components:
-    * SongIndexItem
+    * TrackIndexItem
 
-* SongSearchIndexContainer + SongSearchIndex
+* TrackSearchIndexContainer + TrackSearchIndex
   * Route: /#/search
-  * State: songs, users, filteredSongIds
+  * State: tracks, users, filteredTrackIds
   * Components:
-    * SongSearchIndexItem
+    * TrackSearchIndexItem
 
-* SongShowContainer + SongShow
-  * Route: /#/songs/:songId
-  * State: songs[:id], users[:id]
+* TrackShowContainer + TrackShow
+  * Route: /#/tracks/:trackId
+  * State: tracks[:id], users[:id]
   * Components:
     * CommentIndexContainer + CommentIndex
       * State: comments
       * Components:
         * CommentIndexItem
 
-* SongFormContainer + SongForm
-  * Route: /#/songs/new and /#/songs/:songId/edit
-  * State: errors.songForm
+* TrackFormContainer + TrackForm
+  * Route: /#/tracks/new and /#/tracks/:trackId/edit
+  * State: errors.trackForm
 
 # Session
 * SessionFormContainer + SessionForm
@@ -59,10 +59,10 @@ Note: All other components are rendered inside Main
 
 * UserShowContainer + UserShow
   * Route: /#/users/:userId
-  * State: users[:id], songs
+  * State: users[:id], tracks
   * Components:
-    * SongIndexContainer + SongIndex
-      * State: songs, users[:id]
+    * TrackIndexContainer + TrackIndex
+      * State: tracks, users[:id]
       * Components:
-        * SongIndexItem
+        * TrackIndexItem
   
