@@ -31,4 +31,4 @@ note: comments will be displayed and created on the track show page
 * `POST /comments`
 * `DELETE /comments/:comment_id`
 
-note: `comments` does not include a `GET` route because they will be included in the `GET /tracks/:track_id` route
+note: `comments` does not include a `GET` route because they will be included in the `GET /tracks/:track_id` and `GET /users/:user_id` routes
