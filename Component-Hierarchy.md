@@ -1,68 +1,68 @@
 # React Component Hierarchy with Wireframes
 
 ## Functional Component Hierarchy
-* Root
-  * App
-    * Header
-    * Main
-    * Footer
+* `Root`
+  * `App`
+    * `Header`
+    * `Main`
+    * `Footer`
 
 ## Header
-* Header
+* `Header`
   * Components
-    * SessionButtonsContainer + SessionButtons
+    * `SessionButtonsContainer` + `SessionButtons`
       * State: session
 
 Note: Inside App
 ## TrackPlayer
-* TrackPlayerContainer + TrackPlayer
+* `TrackPlayerContainer` + `TrackPlayer`
   * State: currentTrack
  
 Note: All other components are rendered inside Main
 ## Tracks
-* TrackIndexContainer + TrackIndex
-  * Route: /#/ and /#/users/:userId/tracks
+* `TrackIndexContainer` + `TrackIndex`
+  * Route: `/#/` and `/#/users/:userId`
   * State: tracks, users
   * Components:
-    * TrackIndexItem
+    * `TrackIndexItem`
 
-* TrackSearchIndexContainer + TrackSearchIndex
-  * Route: /#/search
+* `TrackSearchIndexContainer` + `TrackSearchIndex`
+  * Route: `/#/search`
   * State: tracks, users, filteredTrackIds
   * Components:
-    * TrackSearchIndexItem
+    * `TrackSearchIndexItem`
 
-* TrackShowContainer + TrackShow
-  * Route: /#/tracks/:trackId
+* `TrackShowContainer` + `TrackShow`
+  * Route: `/#/tracks/:trackId`
   * State: tracks[:id], users[:id]
   * Components:
-    * CommentIndexContainer + CommentIndex
+    * `CommentIndexContainer` + `CommentIndex`
       * State: comments
       * Components:
-        * CommentIndexItem
+        * `CommentIndexItem`
 
-* TrackFormContainer + TrackForm
-  * Route: /#/tracks/new and /#/tracks/:trackId/edit
+* `TrackFormContainer` + `TrackForm`
+  * Route: `/#/tracks/new` and `/#/tracks/:trackId/edit`
   * State: errors.trackForm
 
 # Session
-* SessionFormContainer + SessionForm
-  * Route: /#/login and /#/signup
+* `SessionFormContainer` + `SessionForm`
+  * Route: `/#/login` and `/#/signup`
   * State: errors.login
 
 # Users
-* UserSearchIndexContainer + UserSearchIndex
-  * Route /#/search
+* `UserSearchIndexContainer` + `UserSearchIndex`
+  * Route `/#/search`
   * State: users, filteredUserIds
   * Components:
-    * UserSearchIndexItem
+    * `UserSearchIndexItem`
 
-* UserShowContainer + UserShow
+* `UserShowContainer` + `UserShow`
   * Route: /#/users/:userId
   * State: users[:id], tracks
   * Components:
-    * TrackIndexContainer + TrackIndex
+    * `TrackIndexContainer` + `TrackIndex`
       * State: tracks, users[:id]
       * Components:
-        * TrackIndexItem
+        * `TrackIndexItem`
   
