@@ -7,7 +7,7 @@ profile_picture_url | string |
 password_digest | string | not null
 session_token | string | not null, indexed, unique
 
-## Songs
+## Tracks
 column name | data type | details
 --- | --- | ---
 id | int | primary key, not null
@@ -20,15 +20,15 @@ column name | data type | details
 --- | --- | ---
 id | int | primary key, not null
 user_id | int | foreign key (references users), not null, indexed
-song_id | int | foreign key (references songs), not null, indexed
+track_id | int | foreign key (references tracks), not null, indexed
 body | text | 
 
 ## Likes
 column name | data type | details
 --- | --- | ---
 id | int | primary key, not null
-song_id | int | foreign key (references songs), not null, indexed, part of a unique combination index with user_id
-user_id | int | foreign key (references users), not null, indexed, part of a unique combination index with song_id
+track_id | int | foreign key (references tracks), not null, indexed, part of a unique combination index with user_id
+user_id | int | foreign key (references users), not null, indexed, part of a unique combination index with track_id
 
 ## Playlists
 column name | data type | details
@@ -41,5 +41,5 @@ user_id | id | not null, indexed
 column name | data type | details
 --- | --- | ---
 id | int | primary key, not null
-song_id | int | foreign key (references songs), not null, indexed, part of a unique combination index with playlist_id
-playlist_id | int | foreign key (references playlists), not null, indexed, part of a unique combination index with song_id
+track_id | int | foreign key (references tracks), not null, indexed, part of a unique combination index with playlist_id
+playlist_id | int | foreign key (references playlists), not null, indexed, part of a unique combination index with track_id
