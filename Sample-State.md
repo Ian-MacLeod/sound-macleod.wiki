@@ -37,14 +37,14 @@
       100: {
         id: 100,
         userId: 23,
-        songId: 99,
+        trackId: 99,
         createdAt: 1522307372,
-        body: "Great song!"
+        body: "Great track!"
       },
       29: {
         id: 29,
         userId: 21,
-        songId: 99,
+        trackId: 99,
         createdAt: 1522307379,
         body: "I hate this!"
       }
@@ -52,11 +52,11 @@
   },
   ui: {
     loading: false,
-    playingSongId: 82
+    playingTrackId: 82
   },
   errors: {
     login: ["Username can't be blank"],
-    songForm: ["Song title can't be blank"]
+    trackForm: ["Track title can't be blank"]
   },
   session: {
     id: 81,
