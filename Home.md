@@ -2,7 +2,8 @@ Welcome to the sound-macleod wiki!
 
 # Sound MacLeod Design Docs
 
-* [Component Hierarchy](https://github.com/Ian-MacLeod/sound-macleod/wiki/Component-Hierarchy)
-* [Database Schema](https://github.com/Ian-MacLeod/sound-macleod/wiki/Database-Schema)
-* [Sample State](https://github.com/Ian-MacLeod/sound-macleod/wiki/Sample-State)
-* [Routes](https://github.com/Ian-MacLeod/sound-macleod/wiki/Routes)
+* [MVP List](https://github.com/Ian-MacLeod/sound-macleod/wiki/mvp-list)
+* [Component Hierarchy](https://github.com/Ian-MacLeod/sound-macleod/wiki/component-hierarchy)
+* [Database Schema](https://github.com/Ian-MacLeod/sound-macleod/wiki/database-schema)
+* [Sample State](https://github.com/Ian-MacLeod/sound-macleod/wiki/sample-state)
+* [Routes](https://github.com/Ian-MacLeod/sound-macleod/wiki/routes)
