@@ -1,5 +1,3 @@
-# Sound MacLeod Routes
-
 ## Frontend Routes
 * `/tracks` - most played tracks, home page
 * `/login`
