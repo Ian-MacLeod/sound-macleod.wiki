@@ -17,6 +17,9 @@ Note: `TrackPlayerContainer` is inside `App`
 ## TrackPlayer
 * `TrackPlayerContainer` + `TrackPlayer`
   * State: currentTrack, tracks[:id]
+
+[[https://github.com/Ian-MacLeod/sound-macleod/blob/master/blob/page-skeleton.png]]
+
  
 Note: All other components are rendered inside `Main`
 ## Tracks
@@ -32,6 +35,8 @@ Note: All other components are rendered inside `Main`
   * Components:
     * `TrackSearchIndexItem`
 
+[[https://github.com/Ian-MacLeod/sound-macleod/blob/master/blob/track-index-page.png]]
+
 * `TrackShowContainer` + `TrackShow`
   * Route: `/#/tracks/:trackId`
   * State: tracks[:id], users[:id]
@@ -43,6 +48,8 @@ Note: All other components are rendered inside `Main`
       * Components:
         * `CommentIndexItem`
 
+[[https://github.com/Ian-MacLeod/sound-macleod/blob/master/blob/track-detail-page.png]]
+
 * `TrackFormContainer` + `TrackForm`
   * Route: `/#/tracks/new` and `/#/tracks/:trackId/edit`
   * State: errors.trackForm
@@ -51,6 +58,8 @@ Note: All other components are rendered inside `Main`
 * `SessionFormContainer` + `SessionForm`
   * Route: `/#/login` and `/#/signup`
   * State: errors.login
+
+[[https://github.com/Ian-MacLeod/sound-macleod/blob/master/blob/session-page.png]]
 
 # Users
 * `UserSearchIndexContainer` + `UserSearchIndex`
@@ -67,4 +76,6 @@ Note: All other components are rendered inside `Main`
       * State: tracks, users[:id]
       * Components:
         * `TrackIndexItem`
+
+[[https://github.com/Ian-MacLeod/sound-macleod/blob/master/blob/profile-page.png]]
   
