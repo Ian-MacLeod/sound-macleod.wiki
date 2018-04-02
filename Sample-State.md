@@ -52,7 +52,8 @@
   },
   ui: {
     loading: false,
-    playingTrackId: 82
+    playingTrackId: 82,
+    filteredTrackIds: [44, 8, 17]
   },
   errors: {
     login: ["Username can't be blank"],
