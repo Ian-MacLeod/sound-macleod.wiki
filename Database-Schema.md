@@ -43,3 +43,4 @@ column name | data type | details
 id | int | primary key, not null
 track_id | int | foreign key (references tracks), not null, indexed, part of a unique combination index with playlist_id
 playlist_id | int | foreign key (references playlists), not null, indexed, part of a unique combination index with track_id
+ord | int | not null
