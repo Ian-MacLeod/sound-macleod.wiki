@@ -62,14 +62,14 @@ Note: All other components are rendered inside `Main`
 [[https://github.com/Ian-MacLeod/sound-macleod/blob/master/blob/session-page.png]]
 
 # Users
-* `UserSearchIndexContainer` + `UserSearchIndex`
-  * Route `/#/search` and `/#/search/users
+* `UserIndexContainer` + `UserIndex`
+  * Route `/#/search` and `/#/search/users`
   * State: users, ui.filteredUserIds
   * Components:
-    * `UserSearchIndexItem`
+    * `UserIndexItem`
 
 * `UserShowContainer` + `UserShow`
-  * Route: /#/users/:userId
+  * Route: `/#/users/:userId`
   * State: users[:id], tracks
   * Components:
     * `TrackIndexContainer` + `TrackIndex`
@@ -78,4 +78,19 @@ Note: All other components are rendered inside `Main`
         * `TrackIndexItem`
 
 [[https://github.com/Ian-MacLeod/sound-macleod/blob/master/blob/profile-page.png]]
-  
+
+# Playlists
+* `PlaylistIndexContainer` + `PlaylistIndex`
+* Route: `/#/search` and `/#/search/playlists`
+* State: users, playlists, ui.filteredPlaylistIds
+  * Components:
+    * PlaylistIndexItem
+
+* `PlaylistShowContainer` + `PlaylistShow`
+* Route: `/#/playlists/:playlistId`
+* State: users[:id], playlists, tracks, playlistMemberships
+* Components:
+    * `TrackIndexContainer` + `TrackIndex`
+      * State: tracks, users[:id]
+      * Components:
+        * `TrackIndexItem`
