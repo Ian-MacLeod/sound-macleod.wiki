@@ -22,16 +22,10 @@ Note: `TrackPlayerContainer` is inside `App`
 Note: All other components are rendered inside `Main`
 ## Tracks
 * `TrackIndexContainer` + `TrackIndex`
-  * Route: `/#/tracks` and `/#/users/:userId`
+  * Route: `/#/tracks`, `/#/users/:userId`, `/#/search`, `/#/search/tracks`
   * State: tracks, users
   * Components:
     * `TrackIndexItem`
-
-* `TrackSearchIndexContainer` + `TrackSearchIndex`
-  * Route: `/#/search` and `/#/search/tracks`
-  * State: tracks, users, ui.filteredTrackIds
-  * Components:
-    * `TrackSearchIndexItem`
 
 [[https://github.com/Ian-MacLeod/sound-macleod/blob/master/blob/track-index-page.png]]
 
