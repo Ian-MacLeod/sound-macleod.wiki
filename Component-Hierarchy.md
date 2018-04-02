@@ -22,7 +22,7 @@ Note: `TrackPlayerContainer` is inside `App`
 Note: All other components are rendered inside `Main`
 ## Tracks
 * `TrackIndexContainer` + `TrackIndex`
-  * Route: `/#/tracks`, `/#/users/:userId`, `/#/search`, `/#/search/tracks`
+  * Route: `/#/tracks`, `/#/users/:userId`, `/#/search`, `/#/search/tracks`, `/#/playlists/:playlistId`
   * State: tracks, users
   * Components:
     * `TrackIndexItem`
