@@ -28,7 +28,7 @@ Note: All other components are rendered inside `Main`
     * `TrackIndexItem`
 
 * `TrackSearchIndexContainer` + `TrackSearchIndex`
-  * Route: `/#/search` and `/#/search/tracks
+  * Route: `/#/search` and `/#/search/tracks`
   * State: tracks, users, filteredTrackIds
   * Components:
     * `TrackSearchIndexItem`
