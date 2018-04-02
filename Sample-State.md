@@ -48,12 +48,35 @@
         createdAt: 1522307379,
         body: "I hate this!"
       }
+    },
+    playlists: {
+      38: {
+        id: 38,
+        userId: 8,
+        title: "Some songs"
+      }
+    },
+    playlistMembership: {
+      183: {
+        id: 183,
+        trackId: 88,
+        playlistId: 3,
+        ord: 1
+      },
+      314: {
+        id: 314,
+        trackId: 88,
+        playlistId: 35,
+        ord: 4
+      }
     }
   },
   ui: {
     loading: false,
     playingTrackId: 82,
-    filteredTrackIds: [44, 8, 17]
+    filteredTrackIds: [44, 8, 17],
+    filteredUserIds: [12, 13, 40],
+    filteredPlaylistIds: []
   },
   errors: {
     login: ["Username can't be blank"],
