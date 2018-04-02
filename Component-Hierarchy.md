@@ -81,15 +81,15 @@ Note: All other components are rendered inside `Main`
 
 # Playlists
 * `PlaylistIndexContainer` + `PlaylistIndex`
-* Route: `/#/search` and `/#/search/playlists`
-* State: users, playlists, ui.filteredPlaylistIds
-  * Components:
-    * PlaylistIndexItem
+  * Route: `/#/search` and `/#/search/playlists`
+  * State: users, playlists, ui.filteredPlaylistIds
+    * Components:
+      * PlaylistIndexItem
 
 * `PlaylistShowContainer` + `PlaylistShow`
-* Route: `/#/playlists/:playlistId`
-* State: users[:id], playlists, tracks, playlistMemberships
-* Components:
+  * Route: `/#/playlists/:playlistId`
+  * State: users[:id], playlists, tracks, playlistMemberships
+  * Components:
     * `TrackIndexContainer` + `TrackIndex`
       * State: tracks, users[:id]
       * Components:
