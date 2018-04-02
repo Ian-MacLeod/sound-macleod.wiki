@@ -52,6 +52,8 @@ Note: All other components are rendered inside `Main`
   * Route: `/#/tracks/new` and `/#/tracks/:trackId/edit`
   * State: errors.trackForm
 
+[[https://github.com/Ian-MacLeod/sound-macleod/blob/master/blob/track-form-page.png]]
+
 # Session
 * `SessionFormContainer` + `SessionForm`
   * Route: `/#/login` and `/#/signup`
