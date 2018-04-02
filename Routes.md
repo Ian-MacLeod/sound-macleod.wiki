@@ -6,6 +6,9 @@
 * `/tracks/new` - create a track
 * `/tracks/:trackId/edit` - edit a track
 * `/tracks/:trackId` - track show page
+* `/playlists/new` - create a playlist
+* `/playlists/:playlistId/edit` - edit a playlist
+* `/playlists/:playlistId` - playlist show page
 * `/search/:query` - search results
 * `/search/:entity/:query` - search results for entity
 
@@ -28,5 +31,11 @@ note: comments will be displayed and created on the track show page
 ### `comments`
 * `POST /comments`
 * `DELETE /comments/:comment_id`
+### `playlists`
+* `POST /playlists`
+* `DELETE /playlists/:playlist_id`
+* `PATCH /playlists/:playlist_id`
+* `GET /playlists/:playlist_id`
+* `GET /playlists` - for search page, filtered by data/params
 
 note: `comments` does not include a `GET` route because they will be included in the `GET /tracks/:track_id` and `GET /users/:user_id` routes
