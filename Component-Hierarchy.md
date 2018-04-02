@@ -29,7 +29,7 @@ Note: All other components are rendered inside `Main`
 
 * `TrackSearchIndexContainer` + `TrackSearchIndex`
   * Route: `/#/search` and `/#/search/tracks`
-  * State: tracks, users, filteredTrackIds
+  * State: tracks, users, ui.filteredTrackIds
   * Components:
     * `TrackSearchIndexItem`
 
@@ -62,7 +62,7 @@ Note: All other components are rendered inside `Main`
 # Users
 * `UserSearchIndexContainer` + `UserSearchIndex`
   * Route `/#/search` and `/#/search/users
-  * State: users, filteredUserIds
+  * State: users, ui.filteredUserIds
   * Components:
     * `UserSearchIndexItem`
 
