@@ -13,6 +13,8 @@ column name | data type | details
 id | int | primary key, not null
 title | string | indexed, not null
 user_id | int | foreign key (references users), not null, indexed
+image_url | string |
+length | float | not null
 blob_url | string | not null
 
 ## Comments
@@ -22,13 +24,6 @@ id | int | primary key, not null
 user_id | int | foreign key (references users), not null, indexed
 track_id | int | foreign key (references tracks), not null, indexed
 body | text | 
-
-## Likes
-column name | data type | details
---- | --- | ---
-id | int | primary key, not null
-track_id | int | foreign key (references tracks), not null, indexed, part of a unique combination index with user_id
-user_id | int | foreign key (references users), not null, indexed, part of a unique combination index with track_id
 
 ## Playlists
 column name | data type | details
@@ -44,3 +39,12 @@ id | int | primary key, not null
 track_id | int | foreign key (references tracks), not null, indexed, part of a unique combination index with playlist_id
 playlist_id | int | foreign key (references playlists), not null, indexed, part of a unique combination index with track_id
 ord | int | not null
+
+# Bonus
+
+## Likes
+column name | data type | details
+--- | --- | ---
+id | int | primary key, not null
+track_id | int | foreign key (references tracks), not null, indexed, part of a unique combination index with user_id
+user_id | int | foreign key (references users), not null, indexed, part of a unique combination index with track_id
