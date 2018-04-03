@@ -9,14 +9,16 @@
         title: "Bohemian Rhapsody",
         userId: 4,
         likes: 1823,
-        blobUrl: "https://www.example.com/url_slug1"
+        blobUrl: "https://www.example.com/url_slug1",
+        commentIds: [8, 49, 125]
       },
       48: {
         id: 48,
         title: "Juicy",
         userId: 82,
         likes: 2340,
-        blobUrl: "https://www.example.com/url_slug2"
+        blobUrl: "https://www.example.com/url_slug2",
+        commentIds: [204, 592]
       }
     },
     users: {
