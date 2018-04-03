@@ -56,20 +56,7 @@
         id: 38,
         userId: 8,
         title: "Some songs"
-      }
-    },
-    playlistMembership: {
-      183: {
-        id: 183,
-        trackId: 88,
-        playlistId: 3,
-        ord: 1
-      },
-      314: {
-        id: 314,
-        trackId: 88,
-        playlistId: 35,
-        ord: 4
+        tracksByID: [84, 2, 1114, 695]
       }
     }
   },
