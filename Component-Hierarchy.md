@@ -36,7 +36,7 @@ Note: All other components are rendered inside `Main`
     * `CommentFormContainer` + `CommentForm`
       * State: errors.commentForm
     * `CommentIndexContainer` + `CommentIndex`
-      * State: comments
+      * State: comments, users
       * Components:
         * `CommentIndexItem`
 
@@ -82,11 +82,22 @@ Note: All other components are rendered inside `Main`
 
 * `PlaylistShowContainer` + `PlaylistShow`
   * Route: `/#/playlists/:playlistId`
-  * State: users[:id], playlists, tracks, playlistMemberships
+  * State: users[:id], playlists[:id]
   * Components:
     * `TrackIndexContainer` + `TrackIndex`
-      * State: tracks, users[:id]
+      * State: tracks, users
       * Components:
         * `TrackIndexItem`
 
 [[https://github.com/Ian-MacLeod/sound-macleod/blob/master/blob/playlist-detail-page.png]]
+
+* `PlaylistEditFormContainer` + `PlaylistCreateFormContainer` + `PlaylistForm`
+  * Modal
+  * State: playlists[:id], errors.playlistForm
+  * Components:
+    * `TrackIndexContainer` + `TrackIndex`
+      * State: tracks, users
+      * Components:
+        * `TrackIndexItem`
+
+[[https://github.com/Ian-MacLeod/sound-macleod/blob/master/blob/playlist-edit-page.png]]
