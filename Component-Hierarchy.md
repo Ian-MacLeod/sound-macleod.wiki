@@ -88,3 +88,5 @@ Note: All other components are rendered inside `Main`
       * State: tracks, users[:id]
       * Components:
         * `TrackIndexItem`
+
+[[https://github.com/Ian-MacLeod/sound-macleod/blob/master/blob/playlist-detail-page.png]]
