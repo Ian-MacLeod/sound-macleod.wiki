@@ -32,7 +32,7 @@ id | int | primary key, not null
 title | string | not null, indexed
 user_id | id | not null, indexed
 
-## PlaylistMembership
+## PlaylistMemberships
 column name | data type | details
 --- | --- | ---
 id | int | primary key, not null
